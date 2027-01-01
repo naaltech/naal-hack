@@ -11,6 +11,7 @@ import CodeBracketIcon from "heroicons/24/outline/code-bracket.svg"
 import LightBulbIcon from "heroicons/24/outline/light-bulb.svg"
 import MapPinIcon from "heroicons/24/outline/map-pin.svg"
 import UsersIcon from "heroicons/24/outline/users.svg"
+import CurrentYear from "@/components/CurrentYear.astro"
 import Badge from "@/components/ui/Badge.astro"
 import Button from "@/components/ui/Button.astro"
 import EventEndedModal from "@/components/EventEndedModal.astro"
@@ -301,7 +302,7 @@ const socialLinks = [
     <footer class="bg-card border-t py-8">
       <div class="container mx-auto px-4">
         <div class="text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} {t.footer.copyright}</p>
+          <p>&copy; <CurrentYear /> {t.footer.copyright}</p>
           <p>{t.footer.opensource} <a href="https://github.com/naaltech/naal-hack">GitHub</a></p>
         </div>
       </div>
